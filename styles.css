@@ -471,6 +471,12 @@ p {
   padding: clamp(28px, 5vw, 56px);
 }
 
+.policy-content h2 {
+  margin: 34px 0 14px;
+  color: #fff7fb;
+  font-size: clamp(1.35rem, 2.5vw, 1.8rem);
+}
+
 .policy-content p {
   color: #dfd2f4;
   font-size: 1.1rem;
@@ -478,6 +484,14 @@ p {
 
 .policy-content p:last-child {
   margin-bottom: 0;
+}
+
+.policy-content a {
+  color: #f2d9ff;
+  text-decoration: underline;
+  text-decoration-color: rgba(242, 217, 255, 0.62);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
 }
 
 .contact-line {
